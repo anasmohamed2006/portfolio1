@@ -1,0 +1,125 @@
+body{
+    margin: 0;
+    background-color: #1A3263;
+    font-family: monospace;
+}
+.header{
+    background-color: #547792;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    padding: 30px 20px;
+}
+.green{
+    color: #FAB95B;
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav{
+   display: flex;
+   gap: 20px;
+}
+.nav a{
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+.nav a:hover{
+    color: #FAB95B;
+    transform: scale(1,.05,1.05);
+    transition: 2s;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+}
+.hero-text h1{
+    color: aliceblue;
+    font-weight: bold;
+}
+.hero-text p{
+    color: aliceblue;
+    font-size: 15px;
+
+}
+.btn{
+    border-radius: 20px;
+    padding: 10px;
+    border:2px solid black
+}
+.btn:hover{
+    background-color: #FAB95B;
+    transition: 2s;
+    transform: scale(1.05,1.05);
+}
+.abo{
+    padding: 80px;
+    align-items: center;
+}
+.abo h2{
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    
+}
+ h2:hover{
+    color:#FAB95B;
+    transition: 2s;
+    transform: scale(1.05,1.05);
+    
+}
+.abo p{
+    font-size: 20px;
+    color: aliceblue;
+}
+.section{
+    text-align: center;
+    padding: 50px;
+}
+h2{
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.card{
+    background-color: aliceblue;
+    border-radius: 20px;
+    border: 2px solid black;
+    padding: 10px;
+}
+.card:hover{
+     background-color:#FAB95B;
+    transition: 2s;
+    transform: scale(1.05,1.05);
+
+}
+.con{
+    text-align: center;
+}
+.con p{
+    font-size: 20px;
+    color: aliceblue;
+}
+.footer{
+    background-color: bisque;
+    text-align: center;
+    height: 50px;
+    padding: 20px;
+}
